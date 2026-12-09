@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.ahmedalzohairy44.yubdi",
+    "sha256_cert_fingerprints": ["FA:8B:2C:93:98:B9:3A:96:4C:51:BF:EA:22:06:6B:A8:09:F3:B2:B8:55:1C:C3:28:3B:04:6E:CA:97:B3:41:BB"]
+  }
+}]
